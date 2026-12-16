@@ -1,0 +1,4 @@
+interface:
+  display_name: "入诗"
+  short_description: "按诗意和朗诵设计毛泽东诗词及古诗词的水墨短片、分镜与提示词"
+  default_prompt: "用 $rushi 入诗，把这首诗和朗诵做成水墨短片。先读懂全篇的转折，再随原声运镜、落笔，片尾题诗名与作者。"
